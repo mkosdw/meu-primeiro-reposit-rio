@@ -1,3 +1,3 @@
 # meu-primeiro-reposit-rio
 Meu primeiro repositório pra EBAC
-# Sabor six Seven!
+# vinicius256lima@gmail.com
